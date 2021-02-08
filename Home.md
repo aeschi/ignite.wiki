@@ -1,3 +1,5 @@
+FYI, we haven't really used this WIKI yet.
+
 ## MICROAGRESSIONS
 
 Below is a short overview of our project. A more detailed documentation can be found in the respective department pages:
